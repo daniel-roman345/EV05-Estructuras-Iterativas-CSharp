@@ -1,0 +1,14 @@
+C:\Users\EliteBook\EV05_EstructurasIterativas\bin\Debug\net10.0\EV05_EstructurasIterativas.exe
+C:\Users\EliteBook\EV05_EstructurasIterativas\bin\Debug\net10.0\EV05_EstructurasIterativas.deps.json
+C:\Users\EliteBook\EV05_EstructurasIterativas\bin\Debug\net10.0\EV05_EstructurasIterativas.runtimeconfig.json
+C:\Users\EliteBook\EV05_EstructurasIterativas\bin\Debug\net10.0\EV05_EstructurasIterativas.dll
+C:\Users\EliteBook\EV05_EstructurasIterativas\bin\Debug\net10.0\EV05_EstructurasIterativas.pdb
+C:\Users\EliteBook\EV05_EstructurasIterativas\obj\Debug\net10.0\EV05_EstructurasIterativas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\EliteBook\EV05_EstructurasIterativas\obj\Debug\net10.0\EV05_EstructurasIterativas.AssemblyInfoInputs.cache
+C:\Users\EliteBook\EV05_EstructurasIterativas\obj\Debug\net10.0\EV05_EstructurasIterativas.AssemblyInfo.cs
+C:\Users\EliteBook\EV05_EstructurasIterativas\obj\Debug\net10.0\EV05_EstructurasIterativas.csproj.CoreCompileInputs.cache
+C:\Users\EliteBook\EV05_EstructurasIterativas\obj\Debug\net10.0\EV05_EstructurasIterativas.dll
+C:\Users\EliteBook\EV05_EstructurasIterativas\obj\Debug\net10.0\refint\EV05_EstructurasIterativas.dll
+C:\Users\EliteBook\EV05_EstructurasIterativas\obj\Debug\net10.0\EV05_EstructurasIterativas.pdb
+C:\Users\EliteBook\EV05_EstructurasIterativas\obj\Debug\net10.0\EV05_EstructurasIterativas.genruntimeconfig.cache
+C:\Users\EliteBook\EV05_EstructurasIterativas\obj\Debug\net10.0\ref\EV05_EstructurasIterativas.dll
